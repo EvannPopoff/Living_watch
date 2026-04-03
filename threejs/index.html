@@ -3,7 +3,12 @@
 
 <head>
     <meta charset="utf-8">
-    <title>Living Watch</title>
+    <title>Living Watch — TAG Heuer Carrera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Tenor+Sans&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="index.css">
 
     <script type="importmap">
@@ -17,27 +22,90 @@
 </head>
 
 <body>
+    <div class="grain"></div>
+
     <div id="canvas-container"></div>
 
+    <div class="scroll-indicator">
+        <span>SCROLL</span>
+        <div class="scroll-line"></div>
+    </div>
+
+    <div class="logo">
+        <span class="logo-brand">Living Watch</span>
+        <span class="logo-model">Evann POPOFF</span>
+    </div>
+
     <div id="scroll-wrapper">
-        <section class="step">
-            <h1>Le temps ne s'écoule pas.</h1>
+
+        <section class="step step--intro">
+            <div class="step__content step__content--intro">
+                <p class="step__eyebrow">TAG HEUER CARRERA · CARBON</p>
+                <h1 class="step__title step__title--hero">Le temps<br><em>ne s'écoule pas.</em></h1>
+                <p class="step__sub">Il se vit.</p>
+            </div>
         </section>
-        <section class="step">
-            <h2>06:00 - Lever de soleil</h2>
+
+        <section class="step step--sunrise">
+            <div class="step__content step__content--right">
+                <p class="step__time">06 : 00</p>
+                <div class="step__divider"></div>
+                <h2 class="step__title">Lever<br>de soleil</h2>
+                <p class="step__desc">Or chaud sur le Mont-Blanc.<br>La lumière naissante révèle<br>chaque détail du
+                    cadran.</p>
+            </div>
         </section>
-        <section class="step">
-            <h2>12:00 - Zénith</h2>
+
+        <section class="step step--zenith">
+            <div class="step__content step__content--left">
+                <p class="step__time">12 : 00</p>
+                <div class="step__divider"></div>
+                <h2 class="step__title">Zénith</h2>
+                <p class="step__desc">Acier poli sous la clarté<br>absolue du midi.<br>Précision sans compromis.</p>
+            </div>
         </section>
-        <section class="step">
-            <h2>18:00 - Crépuscule</h2>
+
+        <section class="step step--sunset">
+            <div class="step__content step__content--right">
+                <p class="step__time">18 : 00</p>
+                <div class="step__divider"></div>
+                <h2 class="step__title">Crépuscule</h2>
+                <p class="step__desc">Or rose des Alpes.<br>La lumière décline,<br>la montre s'embrase.</p>
+            </div>
         </section>
-        <section class="step">
-            <h2>00:00 - Nuit profonde</h2>
+
+        <section class="step step--night">
+            <div class="step__content step__content--center">
+                <p class="step__time">00 : 00</p>
+                <div class="step__divider"></div>
+                <h2 class="step__title">Nuit<br>profonde</h2>
+                <p class="step__desc">Céramique noire de Genève.<br>Le silence de minuit.</p>
+            </div>
         </section>
-        <section class="step">
-            <h2>Configurateur</h2>
+
+        <section class="step step--config">
+            <div class="step__content step__content--config">
+                <p class="step__eyebrow">Personnalisation</p>
+                <h2 class="step__title">Votre<br><em>signature</em></h2>
+                <p class="step__desc">Configurez votre Carrera.</p>
+
+                <div id="customizer-ui">
+                    <div class="control-row">
+                        <label class="control-label">CADRAN</label>
+                        <input type="color" id="p-dial" class="color-input" value="#000000">
+                    </div>
+                    <div class="control-row">
+                        <label class="control-label">BOÎTIER</label>
+                        <input type="color" id="p-case" class="color-input" value="#ffffff">
+                    </div>
+                    <div class="control-row">
+                        <label class="control-label">LUNETTE</label>
+                        <input type="color" id="p-bezel" class="color-input" value="#ffffff">
+                    </div>
+                </div>
+            </div>
         </section>
+
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
